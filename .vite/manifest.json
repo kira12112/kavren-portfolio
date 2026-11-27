@@ -1,0 +1,23 @@
+{
+  "_client-BF8rEuuD.js": {
+    "file": "assets/client-BF8rEuuD.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/app-NK4P8WTE.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_client-BF8rEuuD.js",
+      "_client-BF8rEuuD.js"
+    ],
+    "css": [
+      "assets/app-zB6w2Jq3.css"
+    ]
+  }
+}

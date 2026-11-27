@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 140" role="img" aria-label="KAVREN — Ideas engineered into experiences">
+  <rect width="620" height="140" fill="#E8E8E6"/>
+  <g transform="translate(12 20) scale(1.0)">
+    <path d="M15 8H31V92H15Z" fill="#25262D"/>
+    <path d="M15 8L23 17L31 8V24L23 32L15 24Z" fill="#101116"/>
+    <path d="M15 76L23 68L31 76V92H15Z" fill="#101116"/>
+    <path d="M27 47L70 10L82 22L43 55L82 78L70 90L27 61Z" fill="#8FBF2D"/>
+    <path d="M27 47L70 10L76 16L35 53Z" fill="#101116"/>
+    <path d="M35 58L76 84L70 90L27 61Z" fill="#6E9224"/>
+    <path d="M15 43H40V57H15Z" fill="#E8E8E6"/>
+    <path d="M31 43L43 52L31 61Z" fill="#25262D"/>
+  </g>
+  <text x="125" y="82" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="2" fill="#101116">KAV</text>
+  <text x="290" y="82" font-family="Arial, Helvetica, sans-serif" font-size="65" font-weight="700" letter-spacing="2" fill="#6E9224">REN</text>
+  <text x="128" y="111" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing=".35" fill="#55565E">Ideas engineered into experiences.</text>
+</svg>

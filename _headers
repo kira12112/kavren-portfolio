@@ -1,0 +1,58 @@
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Cross-Origin-Opener-Policy: same-origin
+  X-Frame-Options: DENY
+/approach/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-+Ozb/ItuZAdaQgJd2RebN2rKWj1XkBuXVaV6/lT4Juo=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/builds/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-S6wmYHJnHLN8bUgDFzGTw0ZpwUWUXsqLebjcjIjFqEw=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/contact/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-16hytVw2SSX3hkefJiVxan9CS+QkbJsd2H4IUWw8haw=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/growth-partner/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-FHfozmosNdt5yUG9l8OmVM1S/oTxw2TNWHPejSjEr58=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-3T3SNxfkVCsSXLoqWCnMnaafmqifqcz/19S077omPB0=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/a-launch-is-version-one/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kBRcNsbW8crj0MoebA9/qbHgRipNw3Gmn2wC/R9EQ1M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/designing-in-two-directions/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kBRcNsbW8crj0MoebA9/qbHgRipNw3Gmn2wC/R9EQ1M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-fGiNU6ZDUVs8auPa32WHrwMBEI5iKGxJo40pNCeaA5M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/say-who-a-project-was-for/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kBRcNsbW8crj0MoebA9/qbHgRipNw3Gmn2wC/R9EQ1M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/the-prototype-is-the-brief/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kBRcNsbW8crj0MoebA9/qbHgRipNw3Gmn2wC/R9EQ1M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/insights/when-not-to-ab-test/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-kBRcNsbW8crj0MoebA9/qbHgRipNw3Gmn2wC/R9EQ1M=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/services/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Ed6Lei7deBSXT1iYYw0V36YZXaA4v7OsRknNjmNl/9c=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/studio/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-+t5Z3fJi7uJxARWEzFEVaSRgtaAn0r97XkxpJNbQiK0=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/cct-academy/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/hshft/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-z0X5LPrfvX6G2I7DI8t+2LiBGSEpYw2Ji3UbggChwc0=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/kirology/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/movie-app/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/the-kadr/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/shopease/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/medical-care/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/dune-coffee/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/torque/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/work/ember/
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-Gu9zTsfluGJpkymXgR9+InomERohT7wqIZHED60BNEk=' 'sha256-lQ1+RbQj/DOb0uLLB+DV5OpoRB74nTYM0lcvQV8vzPY='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://kavren-api.vercel.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
