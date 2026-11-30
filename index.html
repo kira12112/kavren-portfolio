@@ -104,13 +104,9 @@ mark{background:var(--lime);color:var(--lime-ink);padding:0 .12em;border-radius:
 .hero__meta div{display:flex;align-items:baseline;gap:10px}
 .hero__meta dt{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--faint)}
 .hero__meta dd{margin:0;font-size:15px}
-.scroll-cue{position:absolute;left:50%;bottom:8px;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;font-family:var(--mono);font-size:10px;letter-spacing:.22em;color:var(--faint);pointer-events:none;transition:opacity .3s ease-out}
-.scroll-cue::after{content:"";width:1px;height:44px;background:linear-gradient(var(--lime),transparent);animation:cue 1.8s ease-in-out infinite;transform-origin:top}
-@keyframes cue{0%{transform:scaleY(0)}45%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
 @media(max-width:1023px){
   .hero{min-height:0;padding-top:56px}
   .hero__art{max-width:560px;margin-inline:auto}
-  .scroll-cue{display:none}
 }
 /* ---------- reveal (once, ease-out, transform+opacity only) ----------
    Content is visible by default; only when JS runs (.js on <html>) do
@@ -123,7 +119,7 @@ mark{background:var(--lime);color:var(--lime-ink);padding:0 .12em;border-radius:
 .js .reveal[data-d="3"]{transition-delay:.24s}
 
 /* ---------- sections ---------- */
-.section{padding:120px 0}
+.section{padding:96px 0}
 .section--alt{background:var(--bg2)}
 .section-head{max-width:860px;margin-bottom:64px}
 .section-head h2{margin:22px 0 18px}
@@ -382,7 +378,6 @@ mark{background:var(--lime);color:var(--lime-ink);padding:0 .12em;border-radius:
       <div><dt>Two ways in</dt><dd>Build, or Growth Partner</dd></div>
     </dl>
   </div>
-  <div class="scroll-cue">Scroll</div>
 </section>
 
 <!-- ============ STATEMENT ============ -->
@@ -617,12 +612,10 @@ mark{background:var(--lime);color:var(--lime-ink);padding:0 .12em;border-radius:
   var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var fine = window.matchMedia("(pointer: fine)").matches;
 
-  /* header border on scroll + fade the scroll cue once the user moves */
+  /* header border on scroll */
   var header = document.getElementById("siteHeader");
-  var cue = document.querySelector(".scroll-cue");
   var onScrollHeader = function(){
     header.classList.toggle("scrolled", window.scrollY > 8);
-    if(cue) cue.style.opacity = window.scrollY > 60 ? "0" : "1";
   };
   window.addEventListener("scroll", onScrollHeader, {passive:true});
   onScrollHeader();
