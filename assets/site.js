@@ -203,11 +203,15 @@
     var strong = unavailable
       ? "We could not send this right now."
       : "Something went wrong on our side, so this was not sent.";
+    var waHref =
+      "https://wa.me/201036896092?text=" +
+      encodeURIComponent("Hi KAVREN — my brief did not send from the website:\n\n" + summary);
     setStatus(
-      "<p><strong>" + esc(strong) + "</strong> Your brief is below so nothing is lost. Copy it and try again later.</p>" +
+      "<p><strong>" + esc(strong) + "</strong> Your brief is below so nothing is lost. You can copy it, or send it straight to us on WhatsApp:</p>" +
         '<textarea readonly rows="7" aria-label="Your brief">' +
         esc(summary) +
-        "</textarea>"
+        "</textarea>" +
+        '<p><a class="btn btn--lime" href="' + waHref + '" target="_blank" rel="noopener">Send this brief on WhatsApp</a></p>'
     );
   }
 
@@ -245,7 +249,7 @@
       signal = controller.signal;
       timeoutId = setTimeout(function () {
         controller.abort();
-      }, 15000);
+      }, 45000);
     } catch (err) {
       signal = undefined;
     }
