@@ -138,7 +138,7 @@
   .p-phone{color:var(--muted);font-size:13px;direction:ltr;text-align:right;font-family:"Space Grotesk","IBM Plex Sans Arabic",sans-serif;letter-spacing:.03em}
   .svc{font-weight:500}
   .doc{color:var(--muted);font-size:13px}
-  .when{white-space:nowrap}
+  .when{white-space:nowrap;font-size:13px}
   .bcode{font-family:"Space Grotesk",monospace;color:var(--muted);letter-spacing:.05em;direction:ltr;text-align:right}
   .pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;white-space:nowrap}
   .pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
@@ -365,7 +365,7 @@
     var d=new Date(),h=d.getHours(),m=d.getMinutes(),ap=h>=12?"PM":"AM";
     h=h%12||12; return h+":"+(m<10?"0":"")+m+" "+ap;
   }
-  function scrollChat(){ chat.scrollTop=chat.scrollHeight; }
+  function scrollChat(){ requestAnimationFrame(function(){ requestAnimationFrame(function(){ chat.scrollTop=chat.scrollHeight; }); }); setTimeout(function(){ chat.scrollTop=chat.scrollHeight; },350); }
 
   function addMsg(text,who,html){
     var el=document.createElement("div");
@@ -501,8 +501,21 @@
     botSay("دي المواعيد المتاحة "+(sel.day==="النهارده"?"النهارده":sel.day)+":").then(function(){
       busy=false;
       setOptions(TIMES.map(function(t){
-        return {label:t,fn:function(){ userPick(t); sel.time=t; finish(); }};
+        return {label:t,fn:function(){ userPick(t); sel.time=t; review(); }};
       }));
+    });
+  }
+  function review(){
+    busy=true;
+    var summary = mode==="reschedule"
+      ? "راجع الموعد الجديد قبل التأكيد:\n\nالخدمة: <b>"+myBooking.service+"</b>\nالدكتور: "+myBooking.doctor+"\nالموعد الجديد: <b>"+sel.day+" · "+sel.time+"</b>"
+      : "راجع حجزك قبل التأكيد:\n\nالخدمة: <b>"+sel.service.name+"</b> ("+sel.service.price+")\nالدكتور: "+sel.service.doctor+"\nالموعد: <b>"+sel.day+" · "+sel.time+"</b>";
+    botSay(null,summary).then(function(){
+      busy=false; scrollChat();
+      var opts=[{label:"تأكيد الحجز",fn:function(){ userPick("تأكيد الحجز"); finish(); }},
+        {label:"تغيير الموعد",cls:"plain",fn:function(){ userPick("تغيير الموعد"); askDay(); }}];
+      if(mode!=="reschedule") opts.push({label:"تغيير الخدمة",cls:"plain",fn:function(){ userPick("تغيير الخدمة"); askService(); }});
+      setOptions(opts); scrollChat();
     });
   }
   function finish(){
@@ -533,6 +546,7 @@
       .then(function(){ busy=false; afterBooking(); });
   }
   function afterBooking(){
+    scrollChat();
     setOptions([
       {label:"تأجيل الموعد",cls:"plain",fn:function(){
         userPick("تأجيل الموعد"); mode="reschedule"; sel={}; askDay();
